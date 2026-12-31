@@ -1,24 +1,36 @@
-AI Automation Starter Kit
+# AI Automation Starter Kit
 
-A beginner-friendly collection of practical Python tools and n8n automation workflows.
+A beginner-friendly collection of practical Python utilities and n8n workflow examples.
 
-Projects
+## What's included
 
-- Python automation tools
-- CSV data summarizer
-- Text cleaner
-- n8n workflow examples
+- `python/text_cleaner.py` — normalize whitespace in a text file.
+- `python/csv_summary.py` — summarize rows, columns, and empty cells in a CSV.
+- `n8n/` — safe starter workflow templates and setup notes.
+- `docs/` — contribution guide and project roadmap.
 
-Technologies
+## Requirements
 
-- Python
-- n8n
-- AI automation
+- Python 3.9 or newer
+- n8n (optional, for workflow examples)
 
-Goal
+## Run the Python tools
 
-Learn AI automation by building useful open-source projects.
+```bash
+python python/text_cleaner.py sample.txt
+python python/csv_summary.py sample.csv
+```
 
-License
+To save cleaned text to a new file:
 
-MIT License
+```bash
+python python/text_cleaner.py sample.txt --output cleaned.txt
+```
+
+## Safety
+
+Never commit passwords, API keys, access tokens, or private data. Review n8n workflows before activating them.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
